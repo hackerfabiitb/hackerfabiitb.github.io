@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inside the fab · HackerFab IITB</title>
+  <meta name="description" content="Inside a chip fab: the building, the EUV scanner and a sputtering chamber. By HackerFab IITB." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="./assets/fab-Cv7lDwvs.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/world-DMO_HKL3.js">
+  <link rel="stylesheet" crossorigin href="./assets/world-CkB_r0xP.css">
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="fade"></div>
+
+  <header id="top">
+    <a class="brand" href="/">HackerFab<span>IITB</span></a>
+    <nav class="pages">
+      <a href="./">Phone → Transistor</a>
+      <a href="./fab.html" class="on">Inside the Fab</a>
+    </nav>
+  </header>
+
+  <aside id="index"><div id="progress"><i></i></div><ol></ol></aside>
+
+  <section id="stats" class="empty">
+    <div class="cap">Key numbers</div>
+    <table><tbody></tbody></table>
+  </section>
+
+  <section id="card">
+    <div class="kicker"></div>
+    <h2></h2>
+    <div class="body"></div>
+    <div class="ctl">
+      <button id="prev">← Back</button>
+      <button id="reset" title="Reset view (R)">⟲</button>
+      <button id="next" class="pri">Next →</button>
+    </div>
+  </section>
+
+  <div id="scale"><span class="lab">field of view ≈ <b class="v"></b></span>
+    <div class="bar"><i class="mark"></i><span>1 m</span><span>1 mm</span><span>1 µm</span><span>1 nm</span></div>
+  </div>
+
+  <figure id="figure"><img alt="" onclick="this.parentNode.classList.toggle('big')" /><figcaption></figcaption></figure>
+
+  <footer id="credits">
+    <div class="now"></div>
+    <div>Images: iFixit (CC BY-NC-SA), TechInsights, ChipWise, High Yield, Branch Education (reference). Layout: sky130 (open PDK). Made by HackerFab IITB for teaching. <a href="./credits.html">All credits</a></div>
+  </footer>
+
+  <div id="hint">drag to orbit · scroll to zoom · ← → keys or the list to change step</div>
+
+</body>
+</html>
